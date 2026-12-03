@@ -5,21 +5,21 @@
 class Detent < Formula
   desc "Agent orchestrator for tracker-backed work queues"
   homepage "https://github.com/digitaldrywood/detent"
-  version "0.193.9"
+  version "0.193.10"
   license "FSL-1.1-ALv2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.9/detent_0.193.9_darwin_amd64.tar.gz"
-      sha256 "8b90c38e8d3d7a0027b9f2726a8ae230a1628463ca66ad8843811da6f068a607"
+      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.10/detent_0.193.10_darwin_amd64.tar.gz"
+      sha256 "f11d9fb025184d7e073560f09cdb74d34e442ae40360d0929f5c874a31f50654"
 
       define_method(:install) do
         bin.install "detent"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.9/detent_0.193.9_darwin_arm64.tar.gz"
-      sha256 "ddd271f9d4d644f5811610f8064e343af79ee654e28e7e33fa06a7dffbff9b5b"
+      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.10/detent_0.193.10_darwin_arm64.tar.gz"
+      sha256 "e844c9ba19c33f4b1b18c49aa5cca0623ffa931d5e77607ed5c6347c06c1eb6e"
 
       define_method(:install) do
         bin.install "detent"
@@ -29,15 +29,15 @@ class Detent < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.9/detent_0.193.9_linux_amd64.tar.gz"
-      sha256 "d5c56d38fd86e7c9631e25662c945c03870be89fe2f495a6b661f7447ad89138"
+      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.10/detent_0.193.10_linux_amd64.tar.gz"
+      sha256 "a80fd4b8b386248fb58a443484fa1de1c152249c4a6fe767648524b8accadb33"
       define_method(:install) do
         bin.install "detent"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.9/detent_0.193.9_linux_arm64.tar.gz"
-      sha256 "191debb1ad029f4e379382daa72a060bbea7ac157cd962f3d5349548ef0078c2"
+      url "https://github.com/digitaldrywood/detent/releases/download/v0.193.10/detent_0.193.10_linux_arm64.tar.gz"
+      sha256 "d49ad41160e6ca07445f8d032756e5416b7c43d8a2aa48819ba99ae1f6ee366c"
       define_method(:install) do
         bin.install "detent"
       end
